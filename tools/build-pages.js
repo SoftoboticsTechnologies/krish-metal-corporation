@@ -13,7 +13,7 @@ const KMC = require(path.join(OUT, 'js', 'products-data.js'));
 const SITE = (process.env.SITE_URL || 'https://softoboticstechnologies.github.io/krish-metal-corporation').replace(/\/+$/, '');
 const OG_IMAGE = SITE + '/assets/images/og-image.png';
 const PHONE = '+919921066212', PHONE_TXT = '+91 99210 66212';
-const EMAIL = 'krishmetalcorp@gmail.com';
+const EMAIL = 'corporate@krishmetal.in';
 const GST = '27AUAPK6096N1Z1';
 const IG = 'https://www.instagram.com/krishmetalcorp/';
 const GMB = 'https://share.google/5WgRgUuL6z1CQN7ll';
@@ -1218,7 +1218,7 @@ ${enquiryForm()}
     <div class="btn-row mt-2" style="justify-content:center"><a class="btn btn--primary" href="${GMB}" target="_blank" rel="noopener"><i class="fa-brands fa-google" aria-hidden="true"></i> View on Google</a><a class="btn btn--outline" href="${GMB}" target="_blank" rel="noopener"><i class="fa-solid fa-star" aria-hidden="true"></i> Review us on Google</a></div>
   </div>
 </section>`;
-  page({ file: 'contact.html', nav: 'contact', title: 'Contact Krish Metal Corporation – Press Brake Tools, Bhosari, Pune', desc: 'Contact Krish Metal Corporation, Landge Industrial Estate, Bhosari, Pune 411039. Call or WhatsApp +91 99210 66212, email krishmetalcorp@gmail.com. Send your drawing for a quote.', crumbs: [['Home', 'index.html'], ['Contact Us']] }, body);
+  page({ file: 'contact.html', nav: 'contact', title: 'Contact Krish Metal Corporation – Press Brake Tools, Bhosari, Pune', desc: 'Contact Krish Metal Corporation, Landge Industrial Estate, Bhosari, Pune 411039. Call or WhatsApp +91 99210 66212, email corporate@krishmetal.in / kapse@krishmetal.in. Send your drawing for a quote.', crumbs: [['Home', 'index.html'], ['Contact Us']] }, body);
 }
 
 /* ================================ 404 ================================ */

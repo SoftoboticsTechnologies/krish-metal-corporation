@@ -18,7 +18,7 @@
   var CONFIG = {
     phone: '+919921066212',
     whatsapp: '919921066212',
-    email: 'krishmetalcorp@gmail.com',
+    email: 'corporate@krishmetal.in',
     company: 'Krish Metal Corporation',
     founded: 2016,
     experienceYears: 14 /* years of experience shown on the site */
