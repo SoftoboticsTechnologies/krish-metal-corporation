@@ -60,7 +60,6 @@ function productSVG(draw, title) {
 <defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDFEFF"/><stop offset=".45" stop-color="#D9E0EA"/><stop offset=".6" stop-color="#F3F6FA"/><stop offset="1" stop-color="#C8D1DE"/></linearGradient>
 <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" fill="none" stroke="#0A47C2" stroke-opacity=".07"/></pattern></defs>
 <style>.s{fill:url(#m);stroke:#0A47C2;stroke-width:3;stroke-linejoin:round}</style>
-<rect width="300" height="300" fill="url(#g)"/>
 <line x1="150" y1="8" x2="150" y2="292" stroke="#0A47C2" stroke-opacity=".35" stroke-dasharray="12 4 2 4"/>
 ${SHAPES[draw]}
 <text x="12" y="290" font-family="Arial, sans-serif" font-size="11" fill="#5B6676">KMC</text>
@@ -384,7 +383,7 @@ function home() {
   const slides = [
     { h: 'Precision Press Brake Tools – <span>KMC / EURO Style</span>', p: 'Punches, dies and holders manufactured in Pune for press brakes from 50+ machine builders.', chips: ['Air bending', 'Coining', 'Bottom bending'], bg: 'hero-1', alt: '' },
     { h: 'Punches · Dies · Radius Tools · <span>Hemming Tools</span> · Adapters &amp; Holders', p: 'One partner for the complete bending set-up – from standard 88° punches to custom radius and Z-bend tooling.', chips: ['100+ profiles', 'Solid & sectioned'], bg: 'hero-2', alt: ' hero__bg--alt' },
-    { h: 'Induction Hardened <span>55–60 HRC</span> for Long Tool Life', p: 'Hardened 3–4 mm deep on every working edge, in Economy, Production and Professional steel grades.', chips: ['C45', 'EN31', 'Cr42Mo4'], bg: 'hero-3', alt: '' },
+    { h: 'Induction Hardened<br><span style="white-space:nowrap">55–60 HRC</span><br>for Long Tool Life', p: 'Hardened 3–4 mm deep on every working edge, in Economy, Production and Professional steel grades.', chips: ['C45', 'EN31', 'Cr42Mo4'], bg: 'hero-3', alt: '' },
     { h: '<span>24h / 48h / 72h</span> Delivery on Stock Items', p: 'Common positions are kept in stock so your machine is back to bending without long waits.', chips: ['Pan-India dispatch', 'Free DXF geometry'], bg: 'hero-4', alt: ' hero__bg--alt' }
   ];
   const slideHTML = slides.map((s, i) => `<div class="hero__slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slides.length}">
