@@ -20,7 +20,8 @@
     whatsapp: '919921066212',
     email: 'krishmetalcorp@gmail.com',
     company: 'Krish Metal Corporation',
-    founded: 2016
+    founded: 2016,
+    experienceYears: 14 /* years of experience shown on the site */
   };
   var $ = function (s, ctx) { return (ctx || document).querySelector(s); };
   var $$ = function (s, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(s)); };
@@ -50,8 +51,8 @@
 
   var year = new Date().getFullYear();
   $$('[data-year]').forEach(function (el) { el.textContent = year; });
-  $$('[data-years-exp]').forEach(function (el) { el.textContent = year - CONFIG.founded; });
-  $$('[data-count-years]').forEach(function (el) { el.setAttribute('data-count', year - CONFIG.founded); });
+  $$('[data-years-exp]').forEach(function (el) { el.textContent = CONFIG.experienceYears; });
+  $$('[data-count-years]').forEach(function (el) { el.setAttribute('data-count', CONFIG.experienceYears); });
 
   /* ---------- 3. STICKY HEADER + BACK TO TOP ---------- */
   var header = $('.site-header');

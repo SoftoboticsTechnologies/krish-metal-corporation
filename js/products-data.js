@@ -24,7 +24,7 @@
   /* Material grades (catalogue page 03) */
   var materials = {
     ECO: { grade: 'ECONOMY', steel: 'C45', strength: '650 / 680 N/mm²', color: '#9CA3AF' },
-    PRD: { grade: 'PRODUCTION', steel: 'C45 quenched', strength: '800 / 850 N/mm²', color: '#E5DCC5' },
+    PRD: { grade: 'PRODUCTION', steel: 'EN31', strength: '800 / 850 N/mm²', color: '#E5DCC5' },
     PRO: { grade: 'PROFESSIONAL', steel: 'Cr42Mo4', strength: '1000 / 1100 N/mm²', color: '#4F81BD' }
   };
 
@@ -239,11 +239,11 @@
 
   /* ---------------- KMC HEMMING DIES ---------------- */
   var HMCOLS = ['Art. N', 'Angle', 'V', 'Hmax', 'Rext', 'Max S (thickness)', 'Weight 835 | 415 mm (kg)', 'Max t/m'];
-  S('PHD-001', 'hemming', { title: 'Spring hemming die', mat: 'ECO', matLabel: 'C45 main body · C45 quenched bottom', width: 60, pneumatic: true, cols: HMCOLS,
+  S('PHD-001', 'hemming', { title: 'Spring hemming die', mat: 'ECO', matLabel: 'C45 main body · EN31 bottom', width: 60, pneumatic: true, cols: HMCOLS,
     rows: ['3506*;35;6;105;1.0;1.0;32 | 16.0;80', '3008*;30;8;110;1.0;1.5;34 | 17.0;80'] });
-  S('PHD-002', 'hemming', { title: 'Compact spring hemming die', mat: 'ECO', matLabel: 'C45 main body · C45 quenched bottom', width: 60, cols: HMCOLS,
+  S('PHD-002', 'hemming', { title: 'Compact spring hemming die', mat: 'ECO', matLabel: 'C45 main body · EN31 bottom', width: 60, cols: HMCOLS,
     rows: ['3506;35;6;100.7;1.0;1.0;34 | 17.0;60', '3508;35;8;100.7;1.0;1.2;34 | 17.0;60'] });
-  S('PHD-003', 'hemming', { title: 'Heavy spring hemming die', mat: 'ECO', matLabel: 'C45 main body · C45 quenched bottom', width: 60, pneumatic: true, cols: HMCOLS,
+  S('PHD-003', 'hemming', { title: 'Heavy spring hemming die', mat: 'ECO', matLabel: 'C45 main body · EN31 bottom', width: 60, pneumatic: true, cols: HMCOLS,
     rows: ['2610*;26;10;135;1.5;2.5;42 | 21.0;100', '2612*;26;12;135;3.0;3.0;42 | 21.0;100'] });
 
   /* ---------------- KMC 2-V (SELF-CENTERING) DIES ---------------- */
@@ -323,7 +323,7 @@
       seo: 'Press Brake Flattening Tool Manufacturer in Pune',
       intro: 'Flattening sets pair a slim 24° / 28° punch with a U-slot die. The punch makes the acute pre-bend; the flat die face then closes the hem. Because the punch blade sits inside the die slot, the tools stay aligned and the hem is flattened evenly over the full length.',
       types: ['PFP-001 flattening punches 28° / 24°, H 128 mm', 'PFD-001 U-dies with slot 8.1 / 10.1 / 12.1 mm'],
-      features: ['C45 quenched for wear resistance', 'Matched punch-die pairs', 'For sheet up to 1.5 mm', 'Ratings up to 80 t/m'] },
+      features: ['EN31 for wear resistance', 'Matched punch-die pairs', 'For sheet up to 1.5 mm', 'Ratings up to 80 t/m'] },
     { key: 'tdies', slug: 't-dies', title: 'T-Dies', menu: 'T-Dies', draw: 'tdie',
       short: 'Single-V T-dies, H 80 & 120 mm, V4 to V25, angles 30° – 90°.',
       seo: 'Press Brake T-Die (V-Die) Manufacturer in Pune',

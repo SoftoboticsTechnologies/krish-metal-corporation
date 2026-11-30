@@ -384,7 +384,7 @@ function home() {
   const slides = [
     { h: 'Precision Press Brake Tools – <span>KMC / EURO Style</span>', p: 'Punches, dies and holders manufactured in Pune for press brakes from 50+ machine builders.', chips: ['Air bending', 'Coining', 'Bottom bending'], bg: 'hero-1', alt: '' },
     { h: 'Punches · Dies · Radius Tools · <span>Hemming Tools</span> · Adapters &amp; Holders', p: 'One partner for the complete bending set-up – from standard 88° punches to custom radius and Z-bend tooling.', chips: ['100+ profiles', 'Solid & sectioned'], bg: 'hero-2', alt: ' hero__bg--alt' },
-    { h: 'Induction Hardened <span>55–60 HRC</span> for Long Tool Life', p: 'Hardened 3–4 mm deep on every working edge, in Economy, Production and Professional steel grades.', chips: ['C45', 'C45 quenched', 'Cr42Mo4'], bg: 'hero-3', alt: '' },
+    { h: 'Induction Hardened <span>55–60 HRC</span> for Long Tool Life', p: 'Hardened 3–4 mm deep on every working edge, in Economy, Production and Professional steel grades.', chips: ['C45', 'EN31', 'Cr42Mo4'], bg: 'hero-3', alt: '' },
     { h: '<span>24h / 48h / 72h</span> Delivery on Stock Items', p: 'Common positions are kept in stock so your machine is back to bending without long waits.', chips: ['Pan-India dispatch', 'Free DXF geometry'], bg: 'hero-4', alt: ' hero__bg--alt' }
   ];
   const slideHTML = slides.map((s, i) => `<div class="hero__slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slides.length}">
@@ -406,7 +406,7 @@ function home() {
 
   const why = [
     ['fa-fire-flame-curved', 'Induction Hardened 55–60 HRC', 'Working areas hardened 3–4 mm deep for edge life that outlasts untreated tooling.'],
-    ['fa-layer-group', '3 Material Grades', 'Economy (C45), Production (C45 quenched) and Professional (Cr42Mo4) – pay only for the strength you need.'],
+    ['fa-layer-group', '3 Material Grades', 'Economy (C45), Production (EN31) and Professional (Cr42Mo4) – pay only for the strength you need.'],
     ['fa-industry', 'Fits 50+ Press Brake Brands', 'Standard KMC / EURO clamping suits a wide range of press brake machines.'],
     ['fa-truck-fast', '24 / 48 / 72 h Stock Delivery', 'Common positions held in stock and dispatched fast across India.'],
     ['fa-compass-drafting', 'Custom Tooling to Drawing', 'Special profiles, joggles and radius tools engineered from your part drawing.'],
@@ -446,7 +446,7 @@ function home() {
   <div class="container split">
     <div class="about-media reveal">
       ${picture(r, 'press-brake-machine', 'Press brake fitted with KMC / EURO style punches', 710, 534, 'loading="lazy"')}
-      <div class="exp-badge"><strong><span data-years-exp>10</span>+</strong><span class="exp-badge__label">Years of<br>Experience</span></div>
+      <div class="exp-badge"><strong><span data-years-exp>14</span>+</strong><span class="exp-badge__label">Years of<br>Experience</span></div>
       ${picture(r, 'tool-stock', 'Stock of press brake punches ready for dispatch', 710, 534, 'loading="lazy" class="about-media__second"')}
     </div>
     <div class="reveal reveal-delay-1">
@@ -483,7 +483,7 @@ function home() {
 <section class="section section--blue">
   <div class="container">
     <div class="counters">
-      <div class="counter"><div class="counter__num"><span data-count="10" data-count-years>10</span><small>+</small></div><div class="counter__label">Years of Experience</div></div>
+      <div class="counter"><div class="counter__num"><span data-count="14" data-count-years>14</span><small>+</small></div><div class="counter__label">Years of Experience</div></div>
       <div class="counter"><div class="counter__num"><span data-count="100">100</span><small>+</small></div><div class="counter__label">Tool Profiles</div></div>
       <div class="counter"><div class="counter__num"><span data-count="50">50</span><small>+</small></div><div class="counter__label">Compatible Machine Brands</div></div>
       <div class="counter"><div class="counter__num">24<small>/</small>48<small>/</small>72<small>h</small></div><div class="counter__label">Delivery Options</div></div>
@@ -702,11 +702,11 @@ function about() {
 <!-- CLIENT: infra-1.jpg … infra-4.jpg are free sample photos from Wikimedia Commons – replace them with photos of your own machines and delete the .img-credit line. -->
 <section class="section section--steel">
   <div class="container">
-    <div class="section-head reveal"><span class="eyebrow">Infrastructure</span><h2>Our facility</h2><p class="lead">CNC machining, induction hardening, grinding and inspection under one roof in Bhosari, Pune.</p></div>
-    <div class="grid-4">
-      ${['CNC machining', 'Induction hardening', 'Precision grinding', 'Inspection & packing'].map((t, i) => `<figure class="card reveal" style="margin:0"><div class="card__media"><img src="assets/images/infrastructure/infra-${i + 1}.jpg" data-placeholder="${t}" alt="${t} at Krish Metal Corporation" width="400" height="300" loading="lazy"></div><figcaption class="card__body"><h3 style="font-size:1.15rem;margin:0">${t}</h3></figcaption></figure>`).join('\n      ')}
+    <div class="section-head reveal"><span class="eyebrow">Infrastructure</span><h2>Our facility</h2><p class="lead">VMC machining, induction hardening, grinding and inspection under one roof in Bhosari, Pune.</p></div>
+    <div class="grid-3">
+      ${[[1, 'VMC machining'], [3, 'Precision grinding'], [4, 'Inspection & packing']].map(([n, t]) => `<figure class="card reveal" style="margin:0"><div class="card__media"><img src="assets/images/infrastructure/infra-${n}.jpg" data-placeholder="${t}" alt="${t} at Krish Metal Corporation" width="400" height="300" loading="lazy"></div><figcaption class="card__body"><h3 style="font-size:1.15rem;margin:0">${t}</h3></figcaption></figure>`).join('\n      ')}
     </div>
-    <p class="img-credit">Sample photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DeckelMaho-DMU50e-MachiningCenter.jpg" target="_blank" rel="noopener">CNC machining</a> by Graibeard (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Using_induction_heating_to_observe_the_behavior_of_metals_in_high_magnetic_fields_(10349574823).jpg" target="_blank" rel="noopener">induction heating</a> by Oak Ridge National Laboratory (CC BY 2.0), <a href="https://commons.wikimedia.org/wiki/File:SurfaceGrinder-Proth-insetMagChuck.jpg" target="_blank" rel="noopener">surface grinder</a> by Graibeard (CC BY-SA 2.5), <a href="https://commons.wikimedia.org/wiki/File:Coordinate_Measuring_Machines_(5885465714).jpg" target="_blank" rel="noopener">CMM inspection</a> by NIST (public domain).</p>
+    <p class="img-credit">Sample photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DeckelMaho-DMU50e-MachiningCenter.jpg" target="_blank" rel="noopener">VMC machining centre</a> by Graibeard (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:SurfaceGrinder-Proth-insetMagChuck.jpg" target="_blank" rel="noopener">surface grinder</a> by Graibeard (CC BY-SA 2.5), <a href="https://commons.wikimedia.org/wiki/File:Coordinate_Measuring_Machines_(5885465714).jpg" target="_blank" rel="noopener">CMM inspection</a> by NIST (public domain).</p>
   </div>
 </section>
 
@@ -805,7 +805,7 @@ function productPage(c) {
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">How it works</span><h2>From drawing to delivered tool</h2></div>
     <div class="grid-4">
-      ${[['fa-file-pen', 'Share your drawing', 'Send a part drawing, sample photo or old blade dimensions on WhatsApp or email.'], ['fa-compass-drafting', 'Engineering review', 'We check machine, material and tonnage and propose the geometry.'], ['fa-gears', 'Manufacture', 'CNC machining, hardening and precision grinding in our Pune facility.'], ['fa-truck-fast', 'Dispatch', 'Packed in wooden boxes and dispatched across India.']].map((s, i) => `<div class="feature reveal${i ? ' reveal-delay-' + i : ''}"><div class="feature__icon"><i class="fa-solid ${s[0]}" aria-hidden="true"></i></div><h3>${i + 1}. ${s[1]}</h3><p>${s[2]}</p></div>`).join('')}
+      ${[['fa-file-pen', 'Share your drawing', 'Send a part drawing, sample photo or old blade dimensions on WhatsApp or email.'], ['fa-compass-drafting', 'Engineering review', 'We check machine, material and tonnage and propose the geometry.'], ['fa-gears', 'Manufacture', 'VMC machining, hardening and precision grinding in our Pune facility.'], ['fa-truck-fast', 'Dispatch', 'Packed in wooden boxes and dispatched across India.']].map((s, i) => `<div class="feature reveal${i ? ' reveal-delay-' + i : ''}"><div class="feature__icon"><i class="fa-solid ${s[0]}" aria-hidden="true"></i></div><h3>${i + 1}. ${s[1]}</h3><p>${s[2]}</p></div>`).join('')}
     </div>
   </div>
 </section>` : '';
