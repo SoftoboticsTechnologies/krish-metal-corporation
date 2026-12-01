@@ -836,7 +836,8 @@ table { border-collapse: collapse; width: 100%; }
     opacity: 1; visibility: visible; transform: translate(-50%, 0); pointer-events: auto;
     transition: opacity .2s, transform .2s, visibility 0s;
   }
-  .mega__inner { overflow: visible; padding: 22px 24px; }
+  /* keep the whole panel (incl. catalogue bar) inside short laptop screens; scrolls if still taller */
+  .mega__inner { overflow-y: auto; overscroll-behavior: contain; max-height: calc(100vh - var(--header-h) - 56px); padding: 22px 24px; }
   .mega__cols { grid-template-columns: repeat(3, 1fr); gap: 6px 24px; padding: 0; }
   .mega__title { display: block; font-family: var(--font-head); font-size: 1rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 4px; padding: 0 10px; }
   .mega a { padding: 8px 10px; border-radius: var(--radius-sm); min-height: 40px; }
@@ -845,6 +846,11 @@ table { border-collapse: collapse; width: 100%; }
   .mega .mega__foot .btn:hover { background: var(--primary-dark); }
   .mega__foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 16px; padding: 14px 10px 0; border-top: 1px solid var(--steel); font-size: .9rem; color: var(--muted); }
   .header-inner { position: relative; }
+  @media (max-height: 820px) {
+    .mega__inner { padding: 14px 20px; }
+    .mega a { min-height: 34px; padding: 5px 10px; }
+    .mega__foot { margin-top: 8px; padding-top: 10px; }
+  }
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
   .grid-4 { grid-template-columns: repeat(4, 1fr); }
   .split { grid-template-columns: 1fr 1fr; }

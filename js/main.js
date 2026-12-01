@@ -111,6 +111,12 @@
   $$('.nav__toggle-sub').forEach(function (btn) {
     var panel = document.getElementById(btn.getAttribute('aria-controls'));
     btn.addEventListener('click', function () {
+      /* Desktop: the menu already opens on hover/focus, so a click goes to the Products page
+         instead of toggling a sticky "open" state that left the panel stuck on screen. */
+      if (desktopMQ.matches) {
+        var all = panel && $('.mega__all', panel);
+        if (all) { window.location.href = all.href; return; }
+      }
       var open = btn.getAttribute('aria-expanded') === 'true';
       btn.setAttribute('aria-expanded', String(!open));
       panel.classList.toggle('is-open', !open);
@@ -462,9 +468,9 @@
   }
 
   /* ---------- 12. GALLERY FILTER ---------- */
-  var gallery = $('.masonry');
-  if (gallery) {
-    var gItems = $$('.masonry__item', gallery);
+  /* Gallery may be split across several .masonry grids (photos first, drawings below) */
+  var gItems = $$('.masonry__item');
+  if (gItems.length) {
     $$('.filter-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         var f = btn.getAttribute('data-filter');
