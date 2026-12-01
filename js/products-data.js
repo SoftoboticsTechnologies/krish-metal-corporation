@@ -419,7 +419,12 @@
     { name: 'Visiontech Engineering', logo: 'visiontech.jpg' }, { name: 'Matchwell Engineering', logo: 'matchwell.jpg' },
     { name: 'Automech', logo: 'automech.jpg' }, { name: 'Gloria Engineering Industries', logo: 'gloria.jpg' },
     { name: 'CEBCO', logo: 'cebco.jpg' }, { name: 'Model Infra Corporation', logo: 'mic.jpg' },
-    { name: 'DMech', logo: 'dmech.jpg' }, { name: 'Jupiter', logo: 'jupiter.jpg' }
+    { name: 'DMech', logo: 'dmech.jpg' }, { name: 'Jupiter', logo: 'jupiter.jpg' },
+    { name: 'AQ', logo: 'aq.jpg' }, { name: 'Faber', logo: 'faber.jpg' },
+    { name: 'Forms+Surfaces', logo: 'forms-surfaces.jpg' }, { name: 'Solidus', logo: 'solidus.jpg' },
+    { name: 'Prompt Lasers', logo: 'prompt-lasers.jpg' }, { name: 'Metafold', logo: 'metafold.jpg' },
+    { name: 'Sandhar', logo: 'sandhar.jpg' }, { name: 'GMP', logo: 'gmp.jpg' },
+    { name: 'PUK Profab', logo: 'puk-profab.jpg' }, { name: 'Sujeet Industries', logo: 'sujeet.jpg' }
   ];
 
   var KMC = {
