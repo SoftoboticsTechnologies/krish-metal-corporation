@@ -21,7 +21,7 @@
     email: 'corporate@krishmetal.in',
     company: 'Krish Metal Corporation',
     founded: 2016,
-    experienceYears: 14 /* years of experience shown on the site */
+    experienceYears: 12 /* years of experience shown on the site */
   };
   var $ = function (s, ctx) { return (ctx || document).querySelector(s); };
   var $$ = function (s, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(s)); };

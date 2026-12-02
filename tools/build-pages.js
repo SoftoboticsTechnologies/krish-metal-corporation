@@ -482,7 +482,7 @@ function home() {
 <section class="section section--blue">
   <div class="container">
     <div class="counters">
-      <div class="counter"><div class="counter__num"><span data-count="14" data-count-years>14</span><small>+</small></div><div class="counter__label">Years of Experience</div></div>
+      <div class="counter"><div class="counter__num"><span data-count="12" data-count-years>12</span><small>+</small></div><div class="counter__label">Years of Experience</div></div>
       <div class="counter"><div class="counter__num"><span data-count="100">100</span><small>+</small></div><div class="counter__label">Tool Profiles</div></div>
       <div class="counter"><div class="counter__num"><span data-count="50">50</span><small>+</small></div><div class="counter__label">Compatible Machine Brands</div></div>
       <div class="counter"><div class="counter__num">24<small>/</small>48<small>/</small>72<small>h</small></div><div class="counter__label">Delivery Options</div></div>
@@ -611,7 +611,6 @@ ${ctaBand(r)}
     </div>
     <div class="map-wrap reveal reveal-delay-1"><iframe src="${MAP}" title="Map – Krish Metal Corporation, Bhosari, Pune" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   </div>
-  <div class="container"><p class="img-credit">Banner photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Mes_en_groef_van_een_kantbank.jpg" target="_blank" rel="noopener">punch and V-die</a> by Contour (CC0), <a href="https://commons.wikimedia.org/wiki/File:High-tonnage_press_brake.jpg" target="_blank" rel="noopener">press brake</a> by Gasparini Industries (CC BY-SA 4.0), <a href="https://commons.wikimedia.org/wiki/File:Kucie.jpg" target="_blank" rel="noopener">hot forging</a> by Andrzej Otrębski (CC BY-SA 3.0, mirrored and cropped), <a href="https://commons.wikimedia.org/wiki/File:Sparks_fly_at_metal_tech_150623-F-CB366-093.jpg" target="_blank" rel="noopener">CNC machining</a> by Senior Airman David Owsianka, U.S. Air Force (public domain).</p></div>
 </section>`;
   page({ file: 'index.html', nav: 'home', title: 'Press Brake Tools Manufacturer in Pune | Krish Metal Corporation', desc: 'Krish Metal Corporation, Bhosari, Pune – manufacturer of KMC / EURO style press brake punches, dies, gooseneck, radius, hemming, multi-V and 2V self-centering tools. Induction hardened, fast delivery.',
     preload: '<link rel="preload" as="image" href="assets/images/site/hero-1.webp" type="image/webp">\n' }, body);
@@ -698,14 +697,12 @@ function about() {
   </div>
 </section>
 
-<!-- CLIENT: infra-1.jpg … infra-4.jpg are free sample photos from Wikimedia Commons – replace them with photos of your own machines and delete the .img-credit line. -->
 <section class="section section--steel">
   <div class="container">
     <div class="section-head reveal"><span class="eyebrow">Infrastructure</span><h2>Our facility</h2><p class="lead">VMC machining, induction hardening, grinding and inspection under one roof in Bhosari, Pune.</p></div>
     <div class="grid-3">
-      ${[[1, 'VMC machining'], [3, 'Precision grinding'], [4, 'Inspection & packing']].map(([n, t]) => `<figure class="card reveal" style="margin:0"><div class="card__media"><img src="assets/images/infrastructure/infra-${n}.jpg" data-placeholder="${t}" alt="${t} at Krish Metal Corporation" width="400" height="300" loading="lazy"></div><figcaption class="card__body"><h3 style="font-size:1.15rem;margin:0">${t}</h3></figcaption></figure>`).join('\n      ')}
+      ${[[1, 'VMC machining'], [3, 'Precision grinding'], [4, 'Inspection & packing']].map(([n, t]) => `<figure class="card reveal" style="margin:0"><div class="card__media"><img src="${n === 1 ? 'assets/images/vmc%20machine.jpeg' : `assets/images/infrastructure/infra-${n}.jpg`}" data-placeholder="${t}" alt="${t} at Krish Metal Corporation" width="400" height="300" loading="lazy"></div><figcaption class="card__body"><h3 style="font-size:1.15rem;margin:0">${t}</h3></figcaption></figure>`).join('\n      ')}
     </div>
-    <p class="img-credit">Sample photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:DeckelMaho-DMU50e-MachiningCenter.jpg" target="_blank" rel="noopener">VMC machining centre</a> by Graibeard (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:SurfaceGrinder-Proth-insetMagChuck.jpg" target="_blank" rel="noopener">surface grinder</a> by Graibeard (CC BY-SA 2.5), <a href="https://commons.wikimedia.org/wiki/File:Coordinate_Measuring_Machines_(5885465714).jpg" target="_blank" rel="noopener">CMM inspection</a> by NIST (public domain).</p>
   </div>
 </section>
 
@@ -1103,7 +1100,6 @@ function gallery() {
     <div class="masonry">
       ${items.map((it, i) => `<div class="masonry__item" data-cat="${it[0]}" data-caption="${esc(it[1])}"><button type="button" class="masonry__btn" aria-label="Open image: ${esc(it[1])}"><img src="assets/images/gallery/gallery-${String(i + 1).padStart(2, '0')}.jpg" data-fallback="${it[2]}" alt="${esc(it[1])}" width="400" height="${it[0] === 'workshop' ? 300 : 400}" loading="lazy"><span class="masonry__cap">${esc(it[1])}</span></button></div>`).join('\n      ')}
     </div>
-    <p class="img-credit">Some photos via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bystronic_Bending.jpg" target="_blank" rel="noopener">sectioned punches</a> by Bystronic (CC BY-SA 2.5), <a href="https://commons.wikimedia.org/wiki/File:Mes_en_groef_van_een_kantbank.jpg" target="_blank" rel="noopener">punch and V-die</a> by Contour (CC0).</p>
   </div>
 </section>
 ${ctaBand(r)}`;
